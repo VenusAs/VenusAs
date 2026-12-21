@@ -6,15 +6,26 @@
       <source media="(max-width: 900px) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus-mobile.webp">
       <source media="(max-width: 900px)" srcset="./assets/venus-mobile.png">
       <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus.webp">
-      <img src="./assets/venus.png" width="100%" alt="Venus · AI Builder &amp; AI Product Manager，点击进入个人网站">
+      <img src="./assets/venus.png" width="100%" alt="玻璃立方体折射出 Venus 字样，点击进入个人网站">
     </picture>
   </a>
 </p>
 
-玻璃方块缓缓转动，白色的 **Venus** 在棱边泛出一线蓝和金。<br>
-古人把清晨的金星叫作「启明」。我的两个名字，恰好指向同一颗星。
+<p align="center">
+<strong>古人把清晨的金星叫作「启明」。</strong><br>
+彼时残夜未褪，<br>
+群星皆已倦极隐去，<br>
+唯有它独自悬在东方的黛青里。
+</p>
 
-<p><a href="https://venusas.github.io/">个人网站 ↗</a> · 联系我 sunqmpubg@126.com</p>
+<p align="center">
+它不争白昼的喧嚣，<br>
+也不待红日跃出云海，<br>
+只凭一点澄澈的微光，<br>
+便替人间轻轻推开黎明。
+</p>
+
+<p align="center"><a href="https://venusas.github.io/">个人网站 ↗</a> · 联系我 sunqmpubg@126.com</p>
 
 ## 01　精选项目
 
@@ -40,6 +51,14 @@
 
 ## 03　关于我
 
-在 Orca 里，我是个爱出题的 AI 产品经理。比文笔，我会遮住模型的名字，[一份份读完再打分](./writing/model-selection.md)。选知识库，我用[同一套 20 道题](./writing/rag.md)试了三种方案。
+AI 的浪潮滚烫奔涌，<br>
+我不愿做岸边的看客，<br>
+只想迎着风，<br>
+做一名无畏的弄潮儿。
 
-做原型时，我让几个模型分头干活，自己当第一个用户。我最在意的是，模型说「做完了」以后，我还得改多久，才能真正用起来？
+我始终相信，它不是冰冷的机器，<br>
+而是照进生活的一束光，<br>
+温柔托举起每个人的价值与热爱。
+
+往后岁月，我愿一直深耕，<br>
+与这个时代热烈相拥。

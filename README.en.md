@@ -6,15 +6,23 @@
       <source media="(max-width: 900px) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus-mobile.webp">
       <source media="(max-width: 900px)" srcset="./assets/venus-mobile.png">
       <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus.webp">
-      <img src="./assets/venus.png" width="100%" alt="Visit the portfolio of Venus (孙启明), AI Builder and AI Product Manager">
+      <img src="./assets/venus.png" width="100%" alt="A glass cube refracts the word Venus. Visit my portfolio.">
     </picture>
   </a>
 </p>
 
-As the glass cube turns, the white letters of **Venus** catch a glint of blue and gold along their edges.<br>
-In Chinese, *Qiming* (启明) is an old name for the morning star. That’s where my two names meet.
+<p align="center">
+<strong>Qiming (启明) is an old Chinese name for Venus at dawn.</strong><br>
+Night lingers. The other stars, weary, have slipped away.<br>
+Venus hangs alone in the indigo of the eastern sky.
+</p>
 
-<p><a href="https://venusas.github.io/en/">Website ↗</a> · Email sunqmpubg@126.com</p>
+<p align="center">
+Before the clamor of day, before the sun crests the sea of clouds,<br>
+one clear point of light gently opens the door to dawn.
+</p>
+
+<p align="center"><a href="https://venusas.github.io/en/">Website ↗</a> · Email sunqmpubg@126.com</p>
 
 ## 01　Selected work
 
@@ -40,6 +48,8 @@ On WeChat, I write in Chinese about the AI experiments I run and how language mo
 
 ## 03　About me
 
-I’m an AI product manager who likes to put models to the test. To compare writing, I hide the model names and [read and score each piece](./writing/model-selection.md). To choose a knowledge base, I asked three systems [the same 20 questions](./writing/rag.md).
+As the wave of AI rolls in, I want to leave the shore, turn into the wind, and ride it without fear.
 
-When I build a prototype in Orca, I give each model a different job. Mine is to be the first user. Once a model says “Done,” how much more work will it take before I can use what it built?
+I’ve always believed there’s more to AI than cold machinery. It can bring a little light into everyday life, helping each of us see our worth and nurture what we love.
+
+In the years ahead, I’ll keep going deeper into this work and embrace this moment with all my heart.
