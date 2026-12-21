@@ -30,12 +30,16 @@
 [**映物 Studio**](https://github.com/VenusAs/yingwu-product-studio) · 商品摄影 [演示 ↗](https://github.com/VenusAs/yingwu-product-studio/blob/main/media/demo.gif)<br>
 先看拍摄方案，再批量生成商品照。想给窗边的马克杯配一只可颂？单独改这一张的布景就行。
 
-## 02　写作与复盘
+## 02　写作
 
-- [三件商品，两个单号，AI 漏读了什么？](https://venusas.github.io/projects/seed-studio/#review)
-- [「帮我直接交了吧」算授权吗？](https://github.com/VenusAs/Biu-Work/blob/master/Biu-Work-4.0/Agent评测报告.md)
-- [哪些客服问题不用调用 DeepSeek？](https://github.com/VenusAs/Multi-Agent-Customer-Service/blob/main/docs/deepseek-live.md)
-- [工单已完成，为什么告警还在？](https://github.com/VenusAs/FactoryGuard/blob/main/docs/delivery/DAY10-001/项目复盘.md)
+我在微信公众号「**拾级日记**」记录自己做过的 AI 实验，也写大模型的工作原理。
+
+- [全程零报错却把事办错，如何搭一套能管住 Agent 的评测体系？](./writing/agent-evaluation.md) [原文 ↗](https://mp.weixin.qq.com/s/Y3_DNUcz5JPgkKqhRUI_YA)
+- [由三种部署方式切入，谈谈 RAG 的来路与归宿](./writing/rag.md) [原文 ↗](https://mp.weixin.qq.com/s/naQkNNrh-M1amsX5sO-dvg)
+- [拿游戏显卡试水LoRA训练，把Qwen3-4B训成废话文学模型](./writing/lora.md) [原文 ↗](https://mp.weixin.qq.com/s/LcL0gPzGs6jUNEOjiBibsw)
+- [能读几万字的 AI，为什么数不清“strawberry”里有几个 r？](./writing/token.md) [原文 ↗](https://mp.weixin.qq.com/s/RBDxTgI_xq_ZIcSVzlksBw)
+
+[查看全部 11 篇文章 →](./writing/README.md)
 
 ## 03　关于我
 

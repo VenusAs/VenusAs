@@ -30,12 +30,16 @@ Describe a trip. The agent checks company policy, calculates a budget, and draft
 [**Yingwu Studio**](https://github.com/VenusAs/yingwu-product-studio) · Photos [Demo ↗](https://github.com/VenusAs/yingwu-product-studio/blob/main/media/demo.gif)<br>
 Plan a shoot from one product photo. Want a croissant next to the mug in the window shot? Edit that scene before generating the full set.
 
-## 02　Case notes
+## 02　Writing
 
-- [Three items, two tracking numbers. What did the AI miss?](https://venusas.github.io/en/projects/seed-studio/#review)
-- [Does “just submit it” count as approval?](https://github.com/VenusAs/Biu-Work/blob/master/Biu-Work-4.0/Agent评测报告.md) · 中文
-- [Which support questions can we answer without calling DeepSeek?](https://github.com/VenusAs/Multi-Agent-Customer-Service/blob/main/docs/deepseek-live.md) · 中文
-- [The work order is closed. Why is the alarm still active?](https://github.com/VenusAs/FactoryGuard/blob/main/docs/delivery/DAY10-001/项目复盘.md) · 中文
+I write about the AI products I build and the experiments behind them on WeChat. These articles are in Chinese.
+
+- [How to evaluate an agent that runs without errors but gets the job wrong](./writing/agent-evaluation.md) [WeChat ↗](https://mp.weixin.qq.com/s/Y3_DNUcz5JPgkKqhRUI_YA)
+- [Dify, WeKnora, or a custom RAG stack? Lessons from the same 20 questions](./writing/rag.md) [WeChat ↗](https://mp.weixin.qq.com/s/naQkNNrh-M1amsX5sO-dvg)
+- [Teaching Qwen3-4B to talk in circles on a gaming GPU](./writing/lora.md) [WeChat ↗](https://mp.weixin.qq.com/s/LcL0gPzGs6jUNEOjiBibsw)
+- [Why can an AI read thousands of words but miscount the r’s in “strawberry”?](./writing/token.md) [WeChat ↗](https://mp.weixin.qq.com/s/RBDxTgI_xq_ZIcSVzlksBw)
+
+[All 11 articles · 拾级日记 →](./writing/README.md)
 
 ## 03　About me
 
