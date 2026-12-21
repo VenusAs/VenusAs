@@ -11,9 +11,8 @@
   </a>
 </p>
 
-I’m an **AI product manager**, and I code my own prototypes.
-
-I care about the few seconds before someone clicks **Confirm**. Why was this reply flagged? How did the agent calculate that budget? Can I change just one shot?
+As the glass cube turns, the white letters of **Venus** catch a glint of blue and gold along their edges.<br>
+In Chinese, *Qiming* (启明) is an old name for the morning star. That’s where my two names meet.
 
 <p><a href="https://venusas.github.io/en/">Website ↗</a> · Email sunqmpubg@126.com</p>
 
@@ -41,6 +40,6 @@ On WeChat, I write in Chinese about the AI experiments I run and how language mo
 
 ## 03　About me
 
-I like testing AI with everyday questions. In the [test set](https://github.com/VenusAs/RAG-enterprise-kb/blob/main/eval_set.json) for a [company knowledge base](https://github.com/VenusAs/RAG-enterprise-kb), I added “What’s on the cafeteria menu?”
+I’m an AI product manager who likes to put models to the test. To compare writing, I hide the model names and [read and score each piece](./writing/model-selection.md). To choose a knowledge base, I asked three systems [the same 20 questions](./writing/rag.md).
 
-There’s no menu in the files. The only answer that passes is “The documents don’t say.”
+When I build a prototype in Orca, I give each model a different job. Mine is to be the first user. Once a model says “Done,” how much more work will it take before I can use what it built?
