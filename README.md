@@ -25,7 +25,11 @@
 便替人间轻轻推开黎明。
 </p>
 
-<p align="center"><a href="https://venusas.github.io/">个人网站 ↗</a> · 联系我 sunqmpubg@126.com</p>
+<p align="center">
+  <a href="https://venusas.github.io/"><picture><source media="(max-width: 691px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/contact/website-stack.svg"><img src="./assets/contact/website.svg" alt="VenusAs 个人网站" title="VenusAs 个人网站"></picture></a>
+  <picture><source media="(max-width: 691px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/contact/email-stack.svg"><img src="./assets/contact/email.svg" alt="sunqmpubg@126.com" title="sunqmpubg@126.com"></picture>
+  <a href="./writing/README.md"><picture><source media="(max-width: 691px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/contact/wechat-stack.svg"><img src="./assets/contact/wechat.svg" alt="微信公众号「拾级日记」文章目录" title="微信公众号「拾级日记」文章目录"></picture></a>
+</p>
 
 ## 01　精选项目
 
@@ -49,16 +53,4 @@
 
 [查看全部 11 篇文章 →](./writing/README.md)
 
-## 03　关于我
-
-AI 的浪潮滚烫奔涌，<br>
-我不愿做岸边的看客，<br>
-只想迎着风，<br>
-做一名无畏的弄潮儿。
-
-我始终相信，它不是冰冷的机器，<br>
-而是照进生活的一束光，<br>
-温柔托举起每个人的价值与热爱。
-
-往后岁月，我愿一直深耕，<br>
-与这个时代热烈相拥。
+<!-- writing:end -->

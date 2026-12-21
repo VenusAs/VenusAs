@@ -22,7 +22,11 @@ Before the clamor of day, before the sun crests the sea of clouds,<br>
 one clear point of light gently opens the door to dawn.
 </p>
 
-<p align="center"><a href="https://venusas.github.io/en/">Website ↗</a> · Email sunqmpubg@126.com</p>
+<p align="center">
+  <a href="https://venusas.github.io/en/"><picture><source media="(max-width: 680px)" srcset="./assets/contact/website-en-stack.svg"><img src="./assets/contact/website-en.svg" alt="VenusAs website" title="VenusAs website"></picture></a>
+  <picture><source media="(max-width: 680px)" srcset="./assets/contact/email-stack.svg"><img src="./assets/contact/email.svg" alt="sunqmpubg@126.com" title="sunqmpubg@126.com"></picture>
+  <a href="./writing/README.md"><picture><source media="(max-width: 680px)" srcset="./assets/contact/wechat-en-stack.svg"><img src="./assets/contact/wechat-en.svg" alt="WeChat · 拾级日记 · Article archive" title="WeChat · 拾级日记 · Article archive"></picture></a>
+</p>
 
 ## 01　Selected work
 
