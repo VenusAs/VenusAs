@@ -2,7 +2,7 @@
 
 # 从 IDE 到 ADE，开发工具四十年的重心转移
 
-孙启明 · 2026.12.06 · [微信原文 ↗](https://mp.weixin.qq.com/s/O9Bk6QwZLbZhhqC67cCMGQ)
+孙启明 · 2026.12.06
 
 > 1983 年，Turbo Pascal 把编辑器和编译器塞进同一块内存，定下了往后四十年 IDE 的模样。2025 至 2026 年，能让多个编程智能体同时在后台干活的 ADE（Agentic Development Environment，智能体开发环境）开始成型。这篇文章按时间线梳理从传统 IDE、AI 增强编辑器到原生 ADE 的演变，再拆开一套标准 ADE 的六层结构与眼下没跨过去的门槛。
 

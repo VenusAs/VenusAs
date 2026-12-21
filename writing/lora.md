@@ -2,7 +2,7 @@
 
 # 拿游戏显卡试水LoRA训练，把Qwen3-4B训成废话文学模型
 
-孙启明 · 2026.12.06 · [微信原文 ↗](https://mp.weixin.qq.com/s/LcL0gPzGs6jUNEOjiBibsw)
+孙启明 · 2026.12.06
 
 ![拿游戏显卡试水 LoRA 训练，2 分 23 秒把 Qwen3-4B 训成废话文学模型](./images/lora/01.png)
 

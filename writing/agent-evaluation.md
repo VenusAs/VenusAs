@@ -2,7 +2,7 @@
 
 # 全程零报错却把事办错，如何搭一套能管住 Agent 的评测体系？
 
-孙启明 · 2026.12.20 · [微信原文 ↗](https://mp.weixin.qq.com/s/Y3_DNUcz5JPgkKqhRUI_YA)
+孙启明 · 2026.12.20
 
 ![全程零报错却把事办错，搭一套管住 Agent 的五步评测体系](./images/agent-evaluation/01.png)
 

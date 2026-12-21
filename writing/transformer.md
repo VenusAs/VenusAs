@@ -2,7 +2,7 @@
 
 # 文字全被切成编号，Transformer怎么就看懂一整段话了？
 
-孙启明 · 2026.11.30 · [微信原文 ↗](https://mp.weixin.qq.com/s/nSn2SiuNpsyPXiRljfEYgA)
+孙启明 · 2026.11.30
 
 > 这是《大模型是怎么炼成的》系列第 2 篇。上一篇聊了文字怎么被切成带编号的 Token；这一篇看第二步，拿到这串编号后，大模型的“大脑” Transformer 是怎么读懂一整段话的。
 

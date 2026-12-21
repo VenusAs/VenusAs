@@ -2,7 +2,7 @@
 
 # 由三种部署方式切入，谈谈 RAG 的来路与归宿
 
-孙启明 · 2026.12.10 · [微信原文 ↗](https://mp.weixin.qq.com/s/naQkNNrh-M1amsX5sO-dvg)
+孙启明 · 2026.12.10
 
 ![由三种部署方式切入，谈谈 RAG 的来路与归宿](./images/rag/01.png)
 

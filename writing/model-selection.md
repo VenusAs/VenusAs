@@ -2,7 +2,7 @@
 
 # 从写作到交互页面，六组测试记录里的模型选择
 
-孙启明 · 2026.12.08 · [微信原文 ↗](https://mp.weixin.qq.com/s/f5yWSLddLRleB58DHevkOQ)
+孙启明 · 2026.12.08
 
 ![从六组任务出发选择模型](./images/model-selection/01.png)
 
