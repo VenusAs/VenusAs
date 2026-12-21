@@ -23,9 +23,9 @@ one clear point of light gently opens the door to dawn.
 </p>
 
 <p align="center">
-  <a href="https://venusas.github.io/en/"><picture><source media="(max-width: 680px)" srcset="./assets/contact/website-en-stack.svg"><img src="./assets/contact/website-en.svg" alt="VenusAs website" title="VenusAs website"></picture></a>
-  <picture><source media="(max-width: 680px)" srcset="./assets/contact/email-stack.svg"><img src="./assets/contact/email.svg" alt="sunqmpubg@126.com" title="sunqmpubg@126.com"></picture>
-  <a href="./writing/README.md"><picture><source media="(max-width: 680px)" srcset="./assets/contact/wechat-en-stack.svg"><img src="./assets/contact/wechat-en.svg" alt="WeChat · 拾级日记 · Article archive" title="WeChat · 拾级日记 · Article archive"></picture></a>
+  <a href="https://venusas.github.io/en/"><picture><source media="(max-width: 835px), (min-width: 1012px) and (max-width: 1160px)" srcset="./assets/contact/website-en-stack.svg"><img src="./assets/contact/website-en.svg" alt="Personal Web · https://venusas.github.io/en/" title="Personal Web · https://venusas.github.io/en/"></picture></a>
+  <picture><source media="(max-width: 835px), (min-width: 1012px) and (max-width: 1160px)" srcset="./assets/contact/email-stack.svg"><img src="./assets/contact/email.svg" alt="sunqmpubg@126.com" title="sunqmpubg@126.com"></picture>
+  <a href="./writing/README.md"><picture><source media="(max-width: 835px), (min-width: 1012px) and (max-width: 1160px)" srcset="./assets/contact/wechat-en-stack.svg"><img src="./assets/contact/wechat-en.svg" alt="WeChat · 拾级日记 · Article archive" title="WeChat · 拾级日记 · Article archive"></picture></a>
 </p>
 
 ## 01　Selected work

@@ -26,9 +26,9 @@
 </p>
 
 <p align="center">
-  <a href="https://venusas.github.io/"><picture><source media="(max-width: 691px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/contact/website-stack.svg"><img src="./assets/contact/website.svg" alt="VenusAs 个人网站" title="VenusAs 个人网站"></picture></a>
-  <picture><source media="(max-width: 691px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/contact/email-stack.svg"><img src="./assets/contact/email.svg" alt="sunqmpubg@126.com" title="sunqmpubg@126.com"></picture>
-  <a href="./writing/README.md"><picture><source media="(max-width: 691px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/contact/wechat-stack.svg"><img src="./assets/contact/wechat.svg" alt="微信公众号「拾级日记」文章目录" title="微信公众号「拾级日记」文章目录"></picture></a>
+  <a href="https://venusas.github.io/"><picture><source media="(max-width: 1160px)" srcset="./assets/contact/website-stack.svg"><img src="./assets/contact/website.svg" alt="Personal Web · https://venusas.github.io/" title="Personal Web · https://venusas.github.io/"></picture></a>
+  <picture><source media="(max-width: 1160px)" srcset="./assets/contact/email-stack.svg"><img src="./assets/contact/email.svg" alt="sunqmpubg@126.com" title="sunqmpubg@126.com"></picture>
+  <a href="./writing/README.md"><picture><source media="(max-width: 1160px)" srcset="./assets/contact/wechat-stack.svg"><img src="./assets/contact/wechat.svg" alt="微信公众号「拾级日记」文章目录" title="微信公众号「拾级日记」文章目录"></picture></a>
 </p>
 
 ## 01　精选项目
