@@ -12,14 +12,7 @@
 </p>
 
 <p align="center">
-<strong>Qiming (启明) is an old Chinese name for Venus at dawn.</strong><br>
-Night lingers. The other stars, weary, have slipped away.<br>
-Venus hangs alone in the indigo of the eastern sky.
-</p>
-
-<p align="center">
-Before the clamor of day, before the sun crests the sea of clouds,<br>
-one clear point of light gently opens the door to dawn.
+<strong>Qiming (启明) is an old Chinese name for Venus at dawn.</strong>
 </p>
 
 <p align="center">

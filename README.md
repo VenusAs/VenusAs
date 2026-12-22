@@ -12,17 +12,7 @@
 </p>
 
 <p align="center">
-<strong>古人把清晨的金星叫作「启明」。</strong><br>
-彼时残夜未褪，<br>
-群星皆已倦极隐去，<br>
-唯有它独自悬在东方的黛青里。
-</p>
-
-<p align="center">
-它不争白昼的喧嚣，<br>
-也不待红日跃出云海，<br>
-只凭一点澄澈的微光，<br>
-便替人间轻轻推开黎明。
+<strong>古人把清晨的金星叫作「启明」。</strong>
 </p>
 
 <p align="center">
