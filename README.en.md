@@ -6,7 +6,7 @@
       <source media="(max-width: 900px) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus-mobile.webp">
       <source media="(max-width: 900px)" srcset="./assets/venus-mobile.png">
       <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus.webp">
-      <img src="./assets/venus.png" width="100%" alt="Venus (金星) seen through a glass cube, with my planet avatar above the final s. Visit my portfolio.">
+      <img src="./assets/venus.png" width="100%" alt="Venus seen through a glass cube, with my planet avatar above the final s. Visit my portfolio.">
     </picture>
   </a>
 </p>

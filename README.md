@@ -6,7 +6,7 @@
       <source media="(max-width: 900px) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus-mobile.webp">
       <source media="(max-width: 900px)" srcset="./assets/venus-mobile.png">
       <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./assets/venus.webp">
-      <img src="./assets/venus.png" width="100%" alt="玻璃立方体折射出 Venus（金星），金星头像悬在字母 s 的右上方。点击进入个人网站。">
+      <img src="./assets/venus.png" width="100%" alt="玻璃立方体折射出 Venus，头像悬在字母 s 的右上方。点击进入个人网站。">
     </picture>
   </a>
 </p>
