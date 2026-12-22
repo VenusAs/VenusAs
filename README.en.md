@@ -1,4 +1,4 @@
-<p align="right"><a href="https://github.com/VenusAs">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a href="https://github.com/VenusAs">简体中文</a> · <strong>English</strong></p>
 
 <p>
   <a href="https://venusas.github.io/en/">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-<strong>Qiming (启明) is an old Chinese name for Venus at dawn.</strong>
+<strong>Qiming (启明)</strong> is an old Chinese name for Venus at dawn.
 </p>
 
 <p align="center">
@@ -23,13 +23,13 @@
 
 ## 01　Selected work
 
-[**Seed Studio**](https://github.com/VenusAs/PM-dataset-engine) · Training data [Try it ↗](https://venusas.github.io/en/projects/seed-studio/#demo)<br>
+[**Seed Studio**](https://github.com/VenusAs/PM-dataset-engine) · Training data [Try it ↗](https://venusas.github.io/en/projects/seed-studio/#demo)<br>
 Turn one support exchange into training examples. If the AI flags a reply for missing a detail that’s right there in the text, check the original and override the verdict.
 
-[**Biu-Work**](https://github.com/VenusAs/Biu-Work) · Travel assistant [Demo ↗](https://github.com/VenusAs/Biu-Work#demo)<br>
+[**Biu-Work**](https://github.com/VenusAs/Biu-Work) · Travel assistant [Demo ↗](https://github.com/VenusAs/Biu-Work#demo)<br>
 Why ¥4,650 for three days in Shenzhen? The agent checks company policy and drafts a travel request. Review and edit each expense before you submit.
 
-[**Yingwu Studio**](https://github.com/VenusAs/yingwu-product-studio) · Photo shoots [Demo ↗](https://github.com/VenusAs/yingwu-product-studio/blob/main/media/demo.gif)<br>
+[**Yingwu Studio**](https://github.com/VenusAs/yingwu-product-studio) · Photo shoots [Demo ↗](https://github.com/VenusAs/yingwu-product-studio/blob/main/media/demo.gif)<br>
 Plan a whole shoot from one product photo. Want a croissant next to the mug by the window? Adjust just that scene before generating the set.
 
 ## 02　Writing
